@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="agent_bg">#F3F7FB</color>
+    <color name="agent_surface">#FFFFFF</color>
+    <color name="agent_chip_bg">#E8EEF9</color>
+    <color name="agent_border">#D7E2F0</color>
+    <color name="agent_text_primary">#102A43</color>
+    <color name="agent_text_secondary">#486581</color>
+    <color name="agent_accent">#1D4ED8</color>
+    <color name="agent_warning">#9A6B00</color>
+    <color name="agent_error">#B42318</color>
+    <color name="agent_toolbar">#0F172A</color>
+    <color name="agent_status_bar">#1F2937</color>
+</resources>

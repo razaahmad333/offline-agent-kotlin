@@ -1,0 +1,17 @@
+<resources>
+    <style name="AppTheme" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/agent_toolbar</item>
+        <item name="colorPrimaryDark">@color/agent_status_bar</item>
+        <item name="colorPrimaryVariant">@color/agent_status_bar</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+        <item name="colorAccent">@color/agent_accent</item>
+        <item name="colorSurface">@color/agent_surface</item>
+        <item name="colorOnSurface">@color/agent_text_primary</item>
+        <item name="colorError">@color/agent_error</item>
+        <item name="android:windowBackground">@color/agent_bg</item>
+        <item name="android:textColorPrimary">@color/agent_text_primary</item>
+        <item name="android:textColorSecondary">@color/agent_text_secondary</item>
+        <item name="android:textColorHint">@color/agent_text_secondary</item>
+        <item name="android:editTextColor">@color/agent_text_primary</item>
+    </style>
+</resources>
